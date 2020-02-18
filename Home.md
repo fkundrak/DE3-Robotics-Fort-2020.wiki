@@ -15,7 +15,7 @@ Here are the tasks:
 ## Contents
 
 ### 1 Preliminary Setup
-1.1 [hyperlink 1](http://google.com)
+1.1 [hyperlink 1](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/1.1-Preliminary-Setup-1)
 
 ### 2 Project Phases
 
