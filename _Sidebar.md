@@ -28,7 +28,4 @@
 ### 3 Additional Research
 3.1 [Section 1](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/3.1-Section-1)
 
-## The Team
-Clara Arcos, Rachel Brown, Franciska Kundrak, Jingtong Ng, Aisling Tai
-
 ## Bibliography
