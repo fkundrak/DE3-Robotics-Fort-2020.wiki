@@ -5,7 +5,7 @@
 
 ### 2 Project Phases
 
-#### 2.1 Phase 1: [Building a Fort in Gazebo](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/2.1-Phase-1:-Building-a-Fort-in-Gazebo)
+#### 2.1 Phase 1: [Building a Fort in Gazebo with One Arm](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/2.1-Phase-1:-Building-a-Fort-in-Gazebo)
 2.1.1 [Pick and Place](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/2.1.1-Pick-and-Place)
 
 2.1.2 [Spawning Models](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/2.1.2-Spawning-Models)
