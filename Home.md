@@ -1,15 +1,14 @@
 # DE3-Robotics-Fort-2020
 Building a Fort using DE NIRO (Baxter robot owned by the Dyson School of Design Engineering).
 ## Introduction
-Our team decided to build a fort using DE NIRO, and we split this project into the following phases: 
-Here are the tasks:
-1. Building a Fort in Gazebo with One Arm
-2. Building a Fort with Baxter with One Arm
-3. Building a Fort in Gazebo with Two Arms
-4. Building a Fort with Baxter with Two Arms
+Our team decided to build a fort using DE NIRO, and we split this project into the following phases:
+1. Building A Fort In Gazebo Using One Arm
+2. Building A Fort With Baxter Using One Arm
+3. Building A Fort In Gazebo Using Two Arms
+4. Building A Fort With Baxter Using Two Arms
 5. Gripper Checking
 
-![Image of the Fort](https://raw.githubusercontent.com/fkundrak/DE3-Robotics-Fort-2020/master/Fort%202.jpg)
+![Image of the Fort](https://github.com/fkundrak/DE3-Robotics-Fort-2020/blob/master/img/Fort%202.jpg)
 
 ## Contents
 
