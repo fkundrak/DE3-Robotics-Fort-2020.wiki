@@ -12,11 +12,11 @@ The first milestone consisted of building the fort using the simulation software
 
 ### Executing the code
 
-Launch DE NIRO in Gazebo
+Launch DE NIRO in Gazebo:
 ```
 $ roslaunch baxter_gazebo baxter_world.launch
 ```
-Run the script
+In a new terminal, run the script (replacing 'phase_1 directory' with the folder containing the file):
 ```
 $ cd ~/phase_1 directory
 $ python phase_1.py
