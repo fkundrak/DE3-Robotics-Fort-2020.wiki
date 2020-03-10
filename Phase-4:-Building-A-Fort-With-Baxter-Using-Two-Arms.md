@@ -29,5 +29,5 @@ $ rosrun baxter_examples gripper_keyboard.py
 In a new terminal, run the script (replacing 'phase_4 directory' with the folder containing the file):
 ```
 $ cd ~/phase_4 directory
-$ python FortGroup3.py
+$ python FortFinal3.py
 ```
