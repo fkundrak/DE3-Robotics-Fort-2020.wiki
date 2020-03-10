@@ -10,8 +10,8 @@
 > [Spawning Models](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Spawning-Models-in-Gazebo) \
 > [Gripper Settings](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Changing-the-Gripper-Settings) \
 > [Brick Physics](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Brick-Physics) \
-> [DE NIRO Physics](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/DE-NIRO-Physics) \
-> [Trouble Shooting](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-1:-Trouble-Shooting)
+> [Inverse Kinematics](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Understanding-Inverse-Kinematics) \
+> [Quaternion](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Understanding-Quaternion)
 
 #### Phase 2: [Building A Fort With Baxter Using One Arm](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-2:-Building-A-Fort-With-Baxter-Using-One-Arm)
 > [Motion Planning](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-2:-Motion-Planning) \
