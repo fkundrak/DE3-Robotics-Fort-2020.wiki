@@ -66,3 +66,4 @@ This can be done in the following way:
 </sdf>
 
 ```
+The modified brick SDF model, along with all other models used for this project, can be found in `/models`.
