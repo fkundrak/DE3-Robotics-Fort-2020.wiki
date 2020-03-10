@@ -1,6 +1,6 @@
 ### Summary
 
-The third milestone consisted in building the fort using the actual robot Baxter, by using both arms simultaneously. The goal was to place two bricks at the same time to reduce the time taken by the robot to build the fort.
+The third milestone consisted in building the fort using the simulation software Gazebo, by using both arms simultaneously. The goal was to place two bricks at the same time to reduce the time taken by the robot to build the fort.
 
 ### Video
 
