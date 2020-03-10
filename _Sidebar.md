@@ -22,7 +22,7 @@
 > [Motion Planning](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Motion-Planning) \
 > [Trouble Shooting](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/DE-NIRO-Physics)
 
-#### Phase 4: [Building A Fort With Baxter Using Two Arms](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-3:-Building-A-Fort-With-Baxter-Using-Two-Arms)
+#### Phase 4: [Building A Fort With Baxter Using Two Arms](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-4:-Building-A-Fort-With-Baxter-Using-Two-Arms)
 > [Threading](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Controlling-Both-Arms-Using-Threading) \
 > [Trouble Shooting](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Spawning-Models)
 
