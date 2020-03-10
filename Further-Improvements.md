@@ -1,1 +1,3 @@
-aaa
+A solution that would be much easier to implement than camera detection but would also increase the accuracy would be to vary DE NIRO's speed. In effect, when bricks were being either picked up or placed, DE NIRO would move very slowly in order to maximise efficiency. When the robot is simply moving a brick from A to B, the speed could be increased as accuracy is not that important. This would ensure that an optimal configuration could be found with regards to speed and accuracy. 
+
+Another improvement would be to implement the flagging code used in the gripper checker code in the main code. This would mean that DE NIRO would check that one brick is placed before placing the next, ensuring that if a brick is missed on one side, the rest of the build waits until the brick is built. This would have been easy to add to our project but unfortunately we didn't do it due to time constraints.
