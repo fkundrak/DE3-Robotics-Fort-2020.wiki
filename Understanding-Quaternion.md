@@ -1,0 +1,5 @@
+A quaternion is an mathematical notation that represents an axis with a rotation around that axis, using the expression: q =(ubsin(θ/2), ucsin(θ/2), udsin(θ/2), cos(θ/2)). It has one real element and three complex elements. They are used as they are simpler to compose than Euler angles and are more compact than rotation matrices.
+
+![](https://github.com/fkundrak/DE3-Robotics-Fort-2020/blob/master/img/quaternion.png)
+
+It is not easy to directly define poses using quaternions so they are usually designed using Euler angles first that are then converted into quaternion form for ROS. The Euler angles are three rotational angles that define orientation with respect to a fixed coordinate frame, namely: roll, pitch and yaw. These Euler angles are converted using the tf module and these can then be used as quaternions in rospy. 
