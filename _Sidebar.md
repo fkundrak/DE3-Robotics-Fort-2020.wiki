@@ -26,7 +26,7 @@
 > [Threading](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Controlling-Both-Arms-Using-Threading) \
 > [Trouble Shooting](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Spawning-Models)
 
-#### Phase 5: [Gripper Checking](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-4:-Building-a-Fort-with-Baxter-using-Image-Recognition)
+#### Phase 5: [Gripper Checking](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-5:-Gripper-Checking)
 
 ### Additional Research
 > [Section 1](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Section-1)
