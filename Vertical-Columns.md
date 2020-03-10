@@ -1,1 +1,3 @@
 To build the fort there are two initial placements of the bricks: a horizontal and a vertical placement. To change the orientation of the brick, its sfd model was changed in ‘brick model collision’ by rotating the pose frame -180 degrees in the y axis. This degree of rotation was chosen to increase the stability of the brick due to the centre of mass of the brick being in the top left corner. This was noted after the brick was initially rotated by 180 and it kept falling over. 
+
+![Screenshot of the Changes made](https://github.com/fkundrak/DE3-Robotics-Fort-2020/blob/master/img/columns.png)
