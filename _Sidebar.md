@@ -13,14 +13,14 @@
 > [DE NIRO Physics](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/DE-NIRO-Physics) \
 > [Trouble Shooting](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/DE-NIRO-Physics)
 
-#### Phase 2: [Building A Fort In Gazebo Using Two Arms](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-2:-Building-A-Fort-In-Gazebo-Using-Two-Arms)
+#### Phase 2: [Building A Fort With Baxter Using One Arm](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-2:-Building-A-Fort-With-Baxter-Using-One-Arm)
+> [Motion Planning](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Motion-Planning) \
+> [Trouble Shooting](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/DE-NIRO-Physics)
+
+#### Phase 3: [Building A Fort In Gazebo Using Two Arms](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-3:-Building-A-Fort-In-Gazebo-Using-Two-Arms)
 > [Fort Construction Set-up](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Pick-and-Place) \
 > [Coordinate System](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Spawning-Models) \
 > [Vertical Columns](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Gripper-Settings)
-
-#### Phase 3: [Building A Fort With Baxter Using One Arm](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-3:-Building-A-Fort-With-Baxter-Using-One-Arm)
-> [Motion Planning](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Motion-Planning) \
-> [Trouble Shooting](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/DE-NIRO-Physics)
 
 #### Phase 4: [Building A Fort With Baxter Using Two Arms](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-4:-Building-A-Fort-With-Baxter-Using-Two-Arms)
 > [Threading](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Controlling-Both-Arms-Using-Threading) \
