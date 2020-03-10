@@ -70,3 +70,4 @@ And here, we can see the arguments of the `load_rbrick` function, which takes in
 ```python
 def load_rbrick(brickid,brick_pose=Pose(position=Point(x=0.5897, y=-0.7, z=0.82)),brick_reference_frame="world"):
 ```
+Note that there are four different brick spawning functions (`load_rbrick`, `load_lbrick`, `load_rbrickv` and `load_lbrickv`) due to differences in SDF models for the vertical and horizontal bricks and differences in position for the right and left bricks
