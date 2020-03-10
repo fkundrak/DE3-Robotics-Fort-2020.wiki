@@ -32,5 +32,3 @@
 
 ### Additional Research
 > [Image Analysis](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Image-Analysis)
-
-## Bibliography
