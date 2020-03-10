@@ -31,6 +31,6 @@
 #### Phase 5: [Gripper Checking](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-5:-Gripper-Checking)
 
 ### Additional Research
-> [Section 1](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Section-1)
+> [Image Analysis](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Image-Analysis)
 
 ## Bibliography
