@@ -4,7 +4,7 @@ The third milestone consisted in building the fort using the simulation software
 
 ### Video
 
-[![Click to watch](https://github.com/fkundrak/DE3-Robotics-Fort-2020/blob/master/img/thumb_GSingle.png)](https://www.youtube.com/watch?v=B7igjoCfPtI)
+[![Click to watch](https://github.com/fkundrak/DE3-Robotics-Fort-2020/blob/master/img/thumb_GDual.png)](https://www.youtube.com/watch?v=wkf-gibEtRk)
 
 ### Pseudo code
 
