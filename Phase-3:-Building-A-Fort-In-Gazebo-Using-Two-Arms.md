@@ -16,8 +16,8 @@ Launch DE NIRO in Gazebo:
 ```
 $ roslaunch baxter_gazebo baxter_world.launch
 ```
-In a new terminal, run the script (replacing 'phase_2 directory' with the folder containing the file):
+In a new terminal, run the script (replacing 'phase_3 directory' with the folder containing the file):
 ```
-$ cd ~/phase_2 directory
-$ python phase_2.py
+$ cd ~/phase_3 directory
+$ python phase_3.py
 ```
