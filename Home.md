@@ -13,7 +13,7 @@ Our team decided to build a fort using DE NIRO, and we split this project into t
 ## Contents
 
 ### Preliminary Setup
-> [Prelim Setup 1](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/1.1-Preliminary-Setup-1)
+> [Set up DE NIRO](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Set-up-DE-NIRO)
 
 ### Project Phases
 
