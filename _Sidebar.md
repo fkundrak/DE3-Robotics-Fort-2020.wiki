@@ -18,7 +18,7 @@
 > [Coordinate System](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Spawning-Models) \
 > [Vertical Columns](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Gripper-Settings)
 
-#### Phase 3: [Building A Fort With Baxter Using One Arm](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-2:-Building-A-Fort-With-Baxter-Using-One-Arm)
+#### Phase 3: [Building A Fort With Baxter Using One Arm](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Phase-3:-Building-A-Fort-With-Baxter-Using-One-Arm)
 > [Motion Planning](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/Motion-Planning) \
 > [Trouble Shooting](https://github.com/fkundrak/DE3-Robotics-Fort-2020/wiki/DE-NIRO-Physics)
 
