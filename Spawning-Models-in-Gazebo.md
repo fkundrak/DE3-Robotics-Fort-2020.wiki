@@ -4,9 +4,9 @@ from gazebo_msgs.srv import (SpawnModel, DeleteModel)
 ```
 ### Example
 
-As an example, the function `load_gazebo_models_table_only` is used to spawn the models of the three tables into the simulation. As seen below, the position is based on where the origin of the tables is located in reference to the frame 'world'.
+As an example, the function `load_gazebo_models_tables` is used to spawn the models of the three tables into the simulation. As seen below, the position is based on where the origin of the tables is located in reference to the frame 'world'.
 ```python
-def load_gazebo_models_table_only(table_pose=Pose(position=Point(x=0.8, y=0.0, z=0.0)), # Location of the origin
+def load_gazebo_models_tables(table_pose=Pose(position=Point(x=0.8, y=0.0, z=0.0)), # Location of the origin
                        table_reference_frame="world", # Reference frame
                        rtable_pose=Pose(position=Point(x=0.8, y=-0.675, z=0.0)),
                        rtable_reference_frame="world",
