@@ -1,4 +1,4 @@
-The origin of the coordinate system used in the code was the floor directly below DE NIRO. The coordinates of the centre of each brick in the fort were calculated using the dimensions of the bricks and the build itself.
+The origin of the coordinate system used in the code was the floor directly below DE NIRO. The coordinates of the centre of each brick in the fort were calculated using the dimensions of the bricks and the build itself. The centre of the bricks was used because items are spawned by default at the centre of the object.
 
 These were the directions for the x, y, and z coordinates:
 ![The coordinate system](https://github.com/fkundrak/DE3-Robotics-Fort-2020/blob/master/img/coords.JPG)
