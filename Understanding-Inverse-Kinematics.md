@@ -1,6 +1,6 @@
 Inverse kinematics (IK) is a method that converts coordinates from the task space to the joint space. It takes the desired pose of the end effector relative to the base frame and the links geometry and then computes a set of joint angles which could be used to achieve the desired pose of the end effector of the robot. However, when implementing IK, a new problem can arise, known as redundancy.
 
-To implement IK, an in-built ROS service was used (line # of `FortFinal3.py`):
+To implement IK, an in-built ROS service was used in `baxter_robot/FortFinal3.py`:
 ```
 from baxter_core_msgs.srv import (SolvePositionIK, SolvePositionIKRequest)
 ```
