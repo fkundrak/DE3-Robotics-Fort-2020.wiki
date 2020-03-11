@@ -1,5 +1,5 @@
 The order in which the bricks were placed was decided in a logical manner, before the initial ‘Pantomime and Planning’ presentations. The optimised sequence is as follows:
 
-![Optimal brick sequence](https://github.com/fkundrak/DE3-Robotics-Fort-2020/blob/master/img/brickseq.png)
+![Optimal brick sequence](https://github.com/fkundrak/DE3-Robotics-Fort-2020/blob/master/img/brickseq.jpg)
 
 For the base layer, the corresponding bricks for each arm are placed as far as possible from one another, in order to avoid arm collisions. This is why no two bricks are simultaneously placed horizontally next to one another. When building the middle layer, it was important to take into account the fact that bricks could now be knocked over if the order was not optimised. In this case, the furthest bricks away from DE NIRO were placed first, whilst making sure that neither arm got too close to one another. The middle columns were placed before the edge bricks to circumvent knocking over bricks. The top layers were ordered in such a way to prevent the arms from colliding.
