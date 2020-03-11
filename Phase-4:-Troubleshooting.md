@@ -1,6 +1,6 @@
 When running the code with two arms moving at the same time, the Gazebo model worked effectively. However, when run on the real robot DE NIRO pushed some bricks after placing them and the rest of the bricks were not placing correctly. This was due to DE NIRO's automatic self-collision detection, which would move the arms away from their desired position if they got too close to each other.
 
-A delay of 15 seconds was added to the right arm of the robot. This was enough time for the left arm to have picked and placed a brick before the right arm attempted to pick the right brick. This can be found inside the right arm function `full_r`, in `baxter_robot/FortFinal3.py`:
+A delay of 15 seconds was added to the right arm of the robot. This was enough time for the left arm to have picked and placed a brick before the right arm attempted to pick the right brick. This can be found inside the right arm function `full_r`, in `baxter_robot/phase_4.py`:
 ```python
 time.sleep(15)
 ```
