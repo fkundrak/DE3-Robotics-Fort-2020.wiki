@@ -4,11 +4,12 @@ Establish the connection between DE NIRO and the computer:
 $ cd ~/catkin_ws
 $ ./baxter.sh
 ```
-Enable DE NIRO and untuck the arms:
+Enable DE NIRO:
 ```
 $ rosrun baxter_tools enable_robot.py -e
-$ rosrun baxter_tools tuck_arms.py -u
 ```
+_Note: as the arms are untucked from within the code, it is not necessary to do this from the terminal._
+
 Calibrate the grippers (type c and C to calibrate the left and right gripper respectively, pressing Ctrl-C when finished):
 ```
 $ rosrun baxter_examples gripper_keyboard.py
