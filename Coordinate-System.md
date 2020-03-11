@@ -1,6 +1,9 @@
+The origin of the coordinate system used in the code was the floor directly below DE NIRO. The coordinates of the centre of each brick in the fort were calculated using the dimensions of the bricks and the build itself.
 
+These were the directions for the x, y, and z coordinates:
+![The coordinate system](https://github.com/fkundrak/DE3-Robotics-Fort-2020/blob/master/img/coords.JPG)
 
-
+This table contains the initial coordinates of each brick: 
 | Section  | Brick no. | X  | Y  | Z  |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Base  | L1  | 0.739  | 0.139  | 0.12  |
@@ -23,4 +26,4 @@
 |   | R9  | 0.643  | 0  | 0.436  |
 |   | L10  | 0.643  | -0.149  | 0.436  |
 
-
+These values were then tweaked until the group was satisfied with the fort's appearance and stability.
